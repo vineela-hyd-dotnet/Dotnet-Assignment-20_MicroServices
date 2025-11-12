@@ -1,0 +1,6 @@
+@Dotnet_Assignment_20_MicroServices_HostAddress = http://localhost:5239
+
+GET {{Dotnet_Assignment_20_MicroServices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
